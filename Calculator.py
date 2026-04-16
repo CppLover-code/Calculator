@@ -11,7 +11,7 @@ def calc(n1:float,n2: float,op: Literal['+','-','*','/']) -> float:
         return n1 * n2
     elif op == '/': 
         if n2 == 0:
-            raise ValueError("Division by zero")
+            raise ZeroDivisionError("Division by zero")
         return n1/n2
     else:
         raise ValueError("Unknown operator")
@@ -29,5 +29,9 @@ while True:
     except ValueError as e:
         print("Error:", e)
 
-        ##
+
+# вынести все проверки из функции
+# сделать меню для выхода из калькулятора
+
+    
 
